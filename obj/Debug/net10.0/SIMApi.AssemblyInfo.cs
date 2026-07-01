@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SIMApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b43ef406e3e8722464bec0ab0d27fd2dfa0237b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("SIMApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SIMApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

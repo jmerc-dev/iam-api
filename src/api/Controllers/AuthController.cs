@@ -11,4 +11,10 @@ public class AuthController : ControllerBase
     //     // Implementation for login logic
     //     return Ok();
     // }
+
+    [HttpGet("test")]
+    public IActionResult Test()
+    {
+        return Ok("Test endpoint is working.");
+    }
 }

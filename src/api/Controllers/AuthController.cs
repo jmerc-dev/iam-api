@@ -13,7 +13,7 @@ public class AuthController : ControllerBase
     // }
 
     [HttpGet("test")]
-    public IActionResult Test()
+    public async Task<IActionResult> Test()
     {
         return Ok("Test endpoint is working.");
     }
